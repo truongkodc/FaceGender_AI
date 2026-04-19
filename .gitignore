@@ -1,0 +1,17 @@
+.venv/
+.venv312/
+.venv312_user/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+.vscode/
+temp/
+local_tmp/
+tools/
+*.code-workspace
+
+# Data & models
+data/
+outputs/
